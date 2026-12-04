@@ -6,6 +6,7 @@
   <a href="https://www.linkedin.com/in/rugved-korhale-302168353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:korhalerugved@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/RugvedK1"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://rugved-nikita.vercel.app"><img src="https://img.shields.io/badge/Our_projects-rugved--nikita.vercel.app-a371f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Our projects" /></a>
 </p>
 
 ## About me
