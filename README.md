@@ -12,10 +12,31 @@
 
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
-- **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml), one focused project a day, from NumPy to PyTorch.
+- **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
+
+## 60 Days of ML: duo run
+
+Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each build every project ourselves, and keep each other accountable.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/Rugved3012/60-days-of-ml">Rugved's log</a></h3>
+      <a href="https://github.com/Rugved3012"><img src="https://github.com/Rugved3012.png" width="72" alt="Rugved3012" /></a><br/><br/>
+      <img src="https://img.shields.io/github/last-commit/Rugved3012/60-days-of-ml?style=flat-square&label=last%20update&color=58a6ff" alt="Last update" /><br/>
+      <a href="https://github.com/Rugved3012/60-days-of-ml#progress"><b>See progress →</b></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/nikitaa679/60-days-challenge">Nikita's log</a></h3>
+      <a href="https://github.com/nikitaa679"><img src="https://github.com/nikitaa679.png" width="72" alt="nikitaa679" /></a><br/><br/>
+      <img src="https://img.shields.io/github/last-commit/nikitaa679/60-days-challenge?style=flat-square&label=last%20update&color=f778ba" alt="Last update" /><br/>
+      <a href="https://github.com/nikitaa679/60-days-challenge#progress"><b>See progress →</b></a>
+    </td>
+  </tr>
+</table>
 
 ## Featured projects
 
@@ -29,7 +50,7 @@ I'm an AI and machine learning developer who learns by building. I turn data int
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" />
       </p>
-      <p><a href="https://resume-studio-flame.vercel.app"><b>Live demo →</b></a></p>
+      <p><a href="https://resume-studio-flame.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Rugved3012/60-days-of-ml">60 Days of ML</a></h3>
@@ -52,7 +73,7 @@ I'm an AI and machine learning developer who learns by building. I turn data int
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
-      <p><a href="https://india-fake-news-detector.vercel.app"><b>Live demo →</b></a> · <a href="https://rugved3012.github.io/india-fake-news-detector/">Write-up</a></p>
+      <p><a href="https://india-fake-news-detector.vercel.app"><b>Live demo →</b></a> · <a href="https://rugved3012.github.io/india-fake-news-detector/">Write-up</a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
     <td width="50%" valign="top"></td>
   </tr>
