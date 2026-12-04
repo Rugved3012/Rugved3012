@@ -42,6 +42,20 @@ I'm an AI and machine learning developer who learns by building. I turn data int
       <p><a href="https://github.com/Rugved3012/60-days-of-ml#-progress"><b>Follow progress →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/india-fake-news-detector">India Fake News Detector</a></h3>
+      <p>Classifies Indian news headlines as real or fake, trained on ~50,000 headlines (IFND), then stress-tested on unseen news sites and US-vs-India transfer. Says "unsure" instead of guessing.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p><a href="https://india-fake-news-detector.vercel.app"><b>Live demo →</b></a> · <a href="https://rugved3012.github.io/india-fake-news-detector/">Write-up</a></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ## Tech stack
