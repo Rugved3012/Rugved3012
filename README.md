@@ -99,7 +99,16 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       </p>
       <p><a href="https://foodly-rn.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/Bloodlink">BloodLink 🩸</a></h3>
+      <p>Live blood stock for all 437 blood banks in Maharashtra, refreshed every 3 hours from the government's e-RaktKosh portal. Find blood by group and district, see a 36-district shortage map, track rare groups and check which banks have stopped updating. In English, मराठी and हिंदी.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      </p>
+      <p><a href="https://rugved3012.github.io/Bloodlink/"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
   </tr>
 </table>
 
