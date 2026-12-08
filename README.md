@@ -76,6 +76,29 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       </p>
       <p><a href="https://india-fake-news-detector.vercel.app"><b>Live demo →</b></a> · <a href="https://rugved3012.github.io/india-fake-news-detector/">Write-up</a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/regrow">Regrow 🦎</a></h3>
+      <p>An image that grows itself from one pixel and heals when you cut it. Every pixel runs the same tiny neural network (a Neural Cellular Automaton). We wounded it 1,488 times to map exactly where regeneration breaks.</p>
+      <p>
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      </p>
+      <p><a href="https://rugved3012.github.io/regrow/"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/foodly">FoOdLY 🍔</a></h3>
+      <p>A city-by-city, dish-by-dish food guide. Pick a city and a dish to get a ranked board of the places locals actually recommend, with the evidence behind every position.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      </p>
+      <p><a href="https://foodly-rn.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
     <td width="50%" valign="top"></td>
   </tr>
 </table>
