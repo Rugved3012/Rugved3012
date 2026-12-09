@@ -14,6 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
+- **Recently shipped:** [BloodLink](https://github.com/Rugved3012/Bloodlink), live blood stock for all 437 blood banks in Maharashtra.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
