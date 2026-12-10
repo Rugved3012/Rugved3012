@@ -111,6 +111,19 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       <p><a href="https://rugved3012.github.io/Bloodlink/"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/-HealthEasi-">HealthEasi 🥗</a></h3>
+      <p>Healthy picks at 35 Indian fast food chains, from McDonald's to Haldiram's. Full nutrition for 96 dishes, a veg / vegan / non-veg toggle, zero-sugar drinks, a meal score ring with an A–E grade, and a food log with streaks and a weekly cheat meal.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p><a href="https://healtheasi.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
+  </tr>
 </table>
 
 ## Tech stack
