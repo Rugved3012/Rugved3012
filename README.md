@@ -123,6 +123,17 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       </p>
       <p><a href="https://healtheasi.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/ishaara">Ishaara 🤟</a></h3>
+      <p>Learn and practise Indian Sign Language with your webcam. A hand-landmark model trained on 41,907 ISL images recognises A–Z and 1–9 in the browser, tells you which finger to fix, and lets you spell words and sentences letter by letter. You can retrain it on your own hand, and video never leaves your device.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe" />
+        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+      </p>
+      <p><a href="https://ishaara-amber.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
   </tr>
 </table>
 
