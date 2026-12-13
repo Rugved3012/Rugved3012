@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [BloodLink](https://github.com/Rugved3012/Bloodlink), live blood stock for all 437 blood banks in Maharashtra.
+- **Recently shipped:** [Kitna Bacha](https://kitna-bacha.vercel.app), a money app for students that tells you each morning how much you can safely spend today.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -134,6 +134,20 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       </p>
       <p><a href="https://ishaara-amber.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/expense-tracker-08">Kitna Bacha 🪙</a></h3>
+      <p>A money app for Indian students. Lock your monthly money once and get one number every morning: what you can safely spend today. It reads bank SMS and UPI screenshots, keeps an emergency fund aside, splits bills, tracks autopay and goal jars, and plays your month back as Money Wrapped. The Android app reads bank SMS by itself and adds a home-screen widget. Your data stays on your phone.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p><a href="https://kitna-bacha.vercel.app"><b>Live demo →</b></a> · <a href="https://github.com/Rugved3012/expense-tracker-08/releases/tag/android-latest">Android app</a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
