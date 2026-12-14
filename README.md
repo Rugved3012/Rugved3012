@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [Kitna Bacha](https://kitna-bacha.vercel.app), a money app for students that tells you each morning how much you can safely spend today.
+- **Recently shipped:** [solarsight](https://solarsight-09.vercel.app), the solar system, a supernova and the black hole TON 618 drawn in millions of glowing points, and [Kitna Bacha](https://kitna-bacha.vercel.app), a money app for students that tells you each morning how much you can safely spend today.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -147,7 +147,17 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       </p>
       <p><a href="https://kitna-bacha.vercel.app"><b>Live demo →</b></a> · <a href="https://github.com/Rugved3012/expense-tracker-08/releases/tag/android-latest">Android app</a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://solarsight-09.vercel.app">solarsight 🪐</a></h3>
+      <p>Three journeys drawn in millions of points of light. Watch the Sun ignite and fly to any planet, cut open a red supergiant and watch its core collapse into a supernova, then fly through the deep field to TON 618, one of the heaviest black holes known, drawn with a ray tracer that bends light the way gravity does.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+      </p>
+      <p><a href="https://solarsight-09.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
   </tr>
 </table>
 
