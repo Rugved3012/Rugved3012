@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [solarsight](https://solarsight-09.vercel.app), the solar system, a supernova and the black hole TON 618 drawn in millions of glowing points, and [Kitna Bacha](https://kitna-bacha.vercel.app), a money app for students that tells you each morning how much you can safely spend today.
+- **Recently shipped:** [Atlas Empire](https://atlas-empire.vercel.app), a world-cities property board game you can play on one phone or online with friends and voice chat, and [solarsight](https://solarsight-09.vercel.app), the solar system, a supernova and the black hole TON 618 drawn in millions of glowing points.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -157,6 +157,19 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
       </p>
       <p><a href="https://solarsight-09.vercel.app"><b>Live demo →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/atlas-empire">Atlas Empire 🌍</a></h3>
+      <p>A world-cities property board game for 2–6 players, made for your phone. Buy cities, collect rent, trade and build up to a hotel, on photoreal landmark scenes with traditional-style music for each country. Pass one phone around, or host a room and play online with live voice chat. New players get a 12-chapter visual rule book.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p><a href="https://atlas-empire.vercel.app"><b>Play it →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
   </tr>
 </table>
