@@ -172,7 +172,7 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
       <p><a href="https://atlas-empire.vercel.app"><b>Play it →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://dead-giveaway-ai.vercel.app">Dead Giveaway 🃏</a></h3>
+      <h3><a href="https://github.com/Rugved3012/dead-giveaway">Dead Giveaway 🃏</a></h3>
       <p>Project 11/60. Play poker against an AI that lies to your face, while a lie detector on the table reads its mind. A small probe looks inside the language model as it speaks and sees whether it believes its own words. On 294 claims from fresh matches it was right 90% of the time; an AI that only listens managed 52%. Try to spot ten bluffs yourself, in the browser.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
