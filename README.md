@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [Atlas Empire](https://atlas-empire.vercel.app), a world-cities property board game you can play on one phone or online with friends and voice chat, and [solarsight](https://solarsight-09.vercel.app), the solar system, a supernova and the black hole TON 618 drawn in millions of glowing points.
+- **Recently shipped:** [Dead Giveaway](https://dead-giveaway-ai.vercel.app), poker against an AI that bluffs, with a lie detector that reads its mind, and [Atlas Empire](https://atlas-empire.vercel.app), a world-cities property board game you can play on one phone or online with friends and voice chat.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -170,6 +170,17 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
       </p>
       <p><a href="https://atlas-empire.vercel.app"><b>Play it →</b></a> · <sub>built by <a href="https://github.com/Rugved3012">@Rugved3012</a> &amp; <a href="https://github.com/nikitaa679">@nikitaa679</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://dead-giveaway-ai.vercel.app">Dead Giveaway 🃏</a></h3>
+      <p>Project 11/60. Play poker against an AI that lies to your face, while a lie detector on the table reads its mind. A small probe looks inside the language model as it speaks and sees whether it believes its own words. On 294 claims from fresh matches it was right 90% of the time; an AI that only listens managed 52%. Try to spot ten bluffs yourself, in the browser.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      </p>
+      <p><a href="https://dead-giveaway-ai.vercel.app"><b>Spot ten bluffs →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
   </tr>
 </table>
