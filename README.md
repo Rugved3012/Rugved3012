@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [Shallow Learning](https://github.com/Rugved3012/shallow-learning), a pond that reads your handwriting with the shape of its floor, and [Dead Giveaway](https://dead-giveaway-ai.vercel.app), poker against an AI that bluffs, with a lie detector that reads its mind.
+- **Recently shipped:** [Shallow Learning](https://shallow-learning.vercel.app), a pond that reads your handwriting with the shape of its floor, and [Dead Giveaway](https://dead-giveaway-ai.vercel.app), poker against an AI that bluffs, with a lie detector that reads its mind.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -193,7 +193,7 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
         <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
       </p>
-      <p><a href="https://github.com/Rugved3012/shallow-learning"><b>View the code →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
+      <p><a href="https://shallow-learning.vercel.app"><b>Draw a number →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
   </tr>
 </table>
