@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [Dead Giveaway](https://dead-giveaway-ai.vercel.app), poker against an AI that bluffs, with a lie detector that reads its mind, and [Atlas Empire](https://atlas-empire.vercel.app), a world-cities property board game you can play on one phone or online with friends and voice chat.
+- **Recently shipped:** [Shallow Learning](https://github.com/Rugved3012/shallow-learning), a pond that reads your handwriting with the shape of its floor, and [Dead Giveaway](https://dead-giveaway-ai.vercel.app), poker against an AI that bluffs, with a lie detector that reads its mind.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -181,6 +181,19 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
       </p>
       <p><a href="https://dead-giveaway-ai.vercel.app"><b>Spot ten bluffs →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/shallow-learning">Shallow Learning 🪔</a></h3>
+      <p>Project 12/60. A pond that reads your handwriting. Draw a number on the water of an old stone tank: waves carry it to ten oil lamps, and the lamp that is shaken the most is the answer. The only thing it ever learned is the shape of its floor, and it reads 95.7% of 10,000 handwritten digits it was not trained on. Drain the tank, press the right hill flat, and it forgets a number.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+      </p>
+      <p><a href="https://github.com/Rugved3012/shallow-learning"><b>View the code →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
   </tr>
 </table>
