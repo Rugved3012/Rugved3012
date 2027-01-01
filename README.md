@@ -14,7 +14,7 @@
 I'm an AI and machine learning developer who learns by building. I turn data into working models and ship them as tools people can use.
 
 - **Now:** working through [60 Days of ML](https://github.com/Rugved3012/60-days-of-ml) side by side with [@nikitaa679](https://github.com/nikitaa679): same plan, one focused project a day, from NumPy to PyTorch.
-- **Recently shipped:** [Poker Online](https://poker-online-xi.vercel.app), Texas Hold'em with friends in a 3D card room, and [Shallow Learning](https://shallow-learning.vercel.app), a pond that reads your handwriting with the shape of its floor.
+- **Recently shipped:** [Encore](https://sing-encore.vercel.app), karaoke in the browser with rooms for friends, and [Poker Online](https://poker-online-xi.vercel.app), Texas Hold'em with friends in a 3D card room.
 - **Learning:** deep learning, neural network internals and model optimization.
 - **Open to:** collaborating on AI, ML and data science projects, internships and research.
 - **Ask me about:** Python, machine learning and getting started with ML projects.
@@ -205,6 +205,19 @@ Two of us, one plan, sixty days. We follow the same day-by-day roadmap, each bui
         <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
       </p>
       <p><a href="https://poker-online-xi.vercel.app"><b>Take a seat →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Rugved3012/encore">Encore 🎤</a></h3>
+      <p>Project 14/60. Press a song and sing. It plays from its official upload, the words light up in time and your microphone gives you a score. Every song has its own moving stage, and Lucid Dreams is a live 3D drive into the sunset. Open a room for up to eight friends and everybody hears the same second, with live voice, duets and battles.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+        <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <p><a href="https://sing-encore.vercel.app"><b>Start singing →</b></a> · <sub>built by <a href="https://github.com/nikitaa679">@nikitaa679</a> &amp; <a href="https://github.com/Rugved3012">@Rugved3012</a></sub></p>
     </td>
   </tr>
 </table>
